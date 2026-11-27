@@ -1,0 +1,113 @@
+/* Hero */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 72px 0 32px;
+  gap: 20px;
+  width: 100%;
+}
+
+/* ---- Logo ---- */
+.hero__logo-wrap {
+  margin-bottom: 8px;
+}
+
+.hero__logo {
+  width: min(380px, 80vw);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 24px rgba(200, 160, 62, 0.25));
+}
+
+/* ---- Arabic welcome ---- */
+.hero__arabic-welcome {
+  font-family: var(--font-arabic);
+  font-size: clamp(1.15rem, 2.5vw, 1.55rem);
+  font-weight: 600;
+  color: var(--gold-light);
+  direction: rtl;
+  letter-spacing: 0.02em;
+}
+
+/* ---- Headline ---- */
+.hero__headline {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.hero__headline-gold {
+  background: var(--gradient-gold-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ---- Supporting text ---- */
+.hero__text {
+  font-size: clamp(0.95rem, 1.8vw, 1.12rem);
+  color: var(--gray-400);
+  max-width: 560px;
+  line-height: 1.75;
+  font-weight: 300;
+}
+
+.hero__arabic-text {
+  font-family: var(--font-arabic);
+  font-size: clamp(0.92rem, 1.6vw, 1.05rem);
+  color: var(--gray-400);
+  direction: rtl;
+  max-width: 520px;
+  line-height: 1.85;
+  font-weight: 400;
+}
+
+/* ---- Decorative dividers ---- */
+.hero__divider-top,
+.hero__divider-bottom {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(320px, 60vw);
+}
+
+.hero__divider-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0.35;
+}
+
+.hero__divider-diamond {
+  width: 7px;
+  height: 7px;
+  background: var(--gold);
+  transform: rotate(45deg);
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+.hero__divider-bottom {
+  margin-top: 4px;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .hero {
+    padding: 48px 0 24px;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 36px 0 16px;
+    gap: 14px;
+  }
+}
